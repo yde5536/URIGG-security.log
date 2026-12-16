@@ -49,6 +49,7 @@
 - [[리눅스마스터 2급 중·하 복습 모의고사]](certs/linuxmaster-study/mock-exam-mid-low/)
 - [[리눅스마스터 2급 오답 총집합 모의고사]](certs/linuxmaster-study/mock-exam-wrong/)
 - [[리눅스마스터 2급 오답 정리 노트]](certs/linuxmaster-study/리눅스마스터2급-오답정리노트.md)
+- [[리눅스마스터 2급 2차 가채점]](certs/linuxmaster-exam/2604-2nd-grading.md)
 
 리눅스마스터 2급 노트 (블로그 시리즈)
 
@@ -84,6 +85,7 @@ URIGG-security.log/
     │   ├── mock-exam-high/  상 복습 모의고사 문제지·정답표
     │   ├── mock-exam-mid-low/  중·하 복습 모의고사 문제지·정답표
     │   └── mock-exam-wrong/  오답 총집합 모의고사 문제지·정답표
+    ├── linuxmaster-exam/   리눅스마스터 2급 시험 채점 기록
     └── linuxmaster-notes/  리눅스마스터 2급 노트 (블로그 시리즈)
 ```
 
