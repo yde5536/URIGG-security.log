@@ -64,6 +64,7 @@
 - [[네트워크 첫걸음 커리큘럼]](curriculum/network-curriculum.md)
 - [[보안 공부 로드맵]](curriculum/roadmap.md)
 - [[파이썬 기초 커리큘럼]](curriculum/python-curriculum.md)
+- [[대학 4년 커리큘럼 (모의해킹 진로)]](curriculum/university-curriculum.md)
 
 ---
 
@@ -79,7 +80,8 @@ URIGG-security.log/
 │   ├── linux-curriculum.md    리눅스 제로부터 커리큘럼
 │   ├── network-curriculum.md  네트워크 첫걸음 커리큘럼
 │   ├── python-curriculum.md   파이썬 기초 커리큘럼
-│   └── roadmap.md             보안 공부 로드맵
+│   ├── roadmap.md             보안 공부 로드맵
+│   └── university-curriculum.md  대학 4년 커리큘럼 (모의해킹 진로)
 └── certs/      자격증
     ├── linuxmaster-study/  리눅스마스터 2급 공부 계획·오답노트
     │   ├── mock-exam-high/  상 복습 모의고사 문제지·정답표
